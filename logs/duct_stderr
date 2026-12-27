@@ -1,0 +1,33 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-27 14:06:13,882 [    INFO] Validating 4 files
+2026-12-27 14:06:20,865 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:06:20,918 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:06:21,160 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:06:21,283 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:06:21,753 [    INFO] [1/4] sub-rbp4-jRGECO1a-21/sub-rbp4-jRGECO1a-21_ophys.nwb: 2 issues
+2026-12-27 14:06:21,790 [    INFO] [2/4] sub-wt-vpm-556-857-7/sub-wt-vpm-556-857-7_ophys.nwb: 2 issues
+2026-12-27 14:06:22,008 [    INFO] [3/4] sub-SST-tdTomato-1a/sub-SST-tdTomato-1a_ophys.nwb: 3 issues
+2026-12-27 14:06:22,203 [    INFO] [4/4] sub-SST-tdTomato-1/sub-SST-tdTomato-1_ophys.nwb: 3 issues
+2026-12-27 14:06:22,809 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 14
+By severity:
+  ERROR: 4
+  WARNING: 6
+  INFO: 4
+By validator:
+  nwbinspector: 10
+  dandi: 4
+By standard:
+  N/A: 10
+  DANDI-LAYOUT: 4
+2026-12-27 14:06:22,809 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.06.11Z-4335.log
+2026-12-27 14:06:23,713 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.06.23Z-6260.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
